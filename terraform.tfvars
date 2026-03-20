@@ -1,0 +1,5 @@
+resource_group_name = "rg-vm-demo"
+location            = "Central US"
+vm_size             = "Standard_B1ls"
+admin_username      = "azureuser"
+admin_password      = "ComplexP@ssw0rd123!"
